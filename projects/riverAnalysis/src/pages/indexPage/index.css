@@ -1,0 +1,40 @@
+.riverIndexBox-tuli {
+  width: 100%;
+  font-size: 14px;
+}
+.riverIndexBox-tuli-li {
+  width: 100%;
+  padding: 5px 10px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border-bottom: 1px solid #666;
+}
+.riverIndexBox-tuli-li-color {
+  width: 121px;
+  height: 28px;
+  line-height: 26px;
+  text-align: center;
+  border: 2px solid #ffffff;
+  opacity: 1;
+  color: #000;
+  font-weight: bold;
+  margin-right: 10px;
+  border-radius: 14px;
+}
+.riverIndexBox-tuli-li-color1 {
+  background-color: #24bbf2;
+  border: 2px solid #fff;
+}
+.riverIndexBox-tuli-li-color2 {
+  background-color: #24bb69;
+  border: 2px solid #fff;
+}
+.riverIndexBox-tuli-li-color3 {
+  background-color: #ffff24;
+  border: 2px solid #fff;
+}
+.riverIndexBox-tuli-li-color4 {
+  background-color: #ff0000;
+  border: 2px solid #fff;
+}

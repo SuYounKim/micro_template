@@ -1,0 +1,61 @@
+{
+  "name": "monorepo",
+  "version": "0.0.1",
+  "packageManager": "yarn@1.22.22",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:ui": "yarn workspace @component/ui start",
+    "build:ui": "yarn workspace @component/ui build",
+    "publish:ui": "yarn workspace @component/ui publish",
+    "start:utils": "yarn workspace @packages/utils start",
+    "build:utils": "yarn workspace @packages/utils build",
+    "publish:utils": "yarn workspace @packages/utils publish",
+    "start:service": "yarn workspace @component/service start",
+    "build:service": "yarn workspace @component/service build",
+    "publish:service": "yarn workspace @component/service publish",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "husky install",
+    "lint": "eslint --fix  packages/utils/src --ext js,ts,tsx,jsx  packages/utils/src --max-warnings 10",
+    "checkContainChinese": "node ./checkContainChinese.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "workspaces": [
+    "packages/servicecomponents",
+    "packages/uicomponents",
+    "packages/utils",
+    "projects/*"
+  ],
+  "devDependencies": {
+    "@commitlint/cli": "^17.4.2",
+    "@commitlint/config-conventional": "^17.4.2",
+    "@typescript-eslint/eslint-plugin": "^5.50.0",
+    "@typescript-eslint/parser": "^5.50.0",
+    "@umijs/plugin-qiankun": "^2.42.0",
+    "eslint": "^8.33.0",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.1.0",
+    "umi": "^4.0.47"
+  },
+  "dependencies": {
+    "antd": "^5.26.3",
+    "@ant-design/icons": "^5.0.0",
+    "moment": "^2.29.0",
+    "rc-picker": "^3.0.0",
+    "@changesets/cli": "^2.26.0",
+    "@vitejs/plugin-legacy": "^3.0.2",
+    "turbo": "^1.9.3"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "src/**/*.{ts,tsx}": [
+      "yarn run eslint"
+    ]
+  }
+}

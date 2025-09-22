@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: lx-web
+    component: lx-web-master
+    tier: backend
+  name: lx-web-master
+  namespace: dev
+spec:
+  progressDeadlineSeconds: 600
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lx-web
+      component: lx-web-master
+      tier: backend
+  template:
+    metadata:
+      labels:
+        app: lx-web
+        component: lx-web-master
+        tier: backend
+    spec:
+      containers:
+        - image: __IMAGE__
+          imagePullPolicy: Always
+          name: lx-web-master
+          ports:
+            - containerPort: 8081
+              protocol: TCP
+          resources:
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app: lx-web
+    component: lx-web-master
+    tier: backend
+  name: ihm-service
+  namespace: dev
+spec:
+  ports:
+    - name: http
+      port: 8081
+      protocol: TCP
+      targetPort: 8081
+  selector:
+    app: lx-web
+    component: lx-web-master
+    tier: backend
+  sessionAffinity: None
+  type: NodePort
+

@@ -1,0 +1,46 @@
+.listRiver {
+  padding: 10px;
+}
+.listRiver .listRiverTitle {
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.listRiver .listRiverOne {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #fff;
+}
+.listRiver .listRiverTwo {
+  display: flex;
+  margin: 8px 0;
+  align-items: center;
+}
+.listRiver .listRiverTwo > div {
+  margin-left: 16px;
+  width: fit-content;
+}
+.listRiver .listRiverTwo > span {
+  flex: 1;
+  margin-left: 16px;
+}
+.listRiver .listRiverBottom {
+  display: flex;
+  justify-content: flex-end;
+}
+.listRiver :global .riverAnalysis-table-thead > tr > th {
+  background-color: #ffc000 !important;
+  color: #333 !important;
+}
+.listRiver :global .riverAnalysis-table-tbody > tr.riverAnalysis-table-row-selected > td {
+  background-color: #333 !important;
+}
+.listRiver .clickRowSty {
+  background-color: #a0957c;
+}
+.listRiver :global .riverAnalysis-input-suffix .anticon-search{
+  color:#ffc000 !important;
+}

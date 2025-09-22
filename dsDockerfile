@@ -1,0 +1,24 @@
+# FROM 10.1.48.101:5000/nginx_unprivileged:1.0
+FROM 10.10.20.180:5000/nginx_unprivileged:1.0
+
+USER root
+
+RUN rm /usr/share/nginx/html/index.html
+
+COPY projects/riverAnalysis/dist /usr/share/nginx/html/riverAnalysis
+
+# COPY public/default.conf /etc/nginx/conf.d/default.conf
+
+# CORS 에러 발생을 차단하기 위한 사전작성 설정 정보 적용
+COPY default.conf /etc/nginx/conf.d/
+
+# USER nginx
+
+# EXPOSE 8087
+
+RUN mkdir /dt_nas
+
+RUN mkdir /share-files
+
+EXPOSE 80
+

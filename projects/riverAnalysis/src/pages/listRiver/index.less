@@ -1,0 +1,62 @@
+@base-color: #fff;
+@primary-color: #FFD040;
+@table-header-color: #ffc000;
+@base-margin: 8px;
+@common-padding: 10px;
+
+.listRiver {
+    padding: @common-padding;
+    .listRiverTitle {
+        text-align: center;
+        font-size: 16px;
+        font-weight: bold;
+        margin: @base-margin 0;
+    }
+    .listRiverOne {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 4px;
+        border-bottom: 2px solid @base-color;
+    }
+    .listRiverTwo {
+        display: flex;
+        margin: @base-margin 0;
+        align-items: center;
+        > div {
+            margin-left: 16px;
+            width: fit-content;
+        }
+        > span {
+            flex: 1;
+            margin-left: 16px;
+            color: #ffc000;
+        }
+        .riverAnalysis-input-suffix{
+            color: #ffc000 !important;
+        }
+    }
+    
+    .listRiverBottom {
+        display: flex;
+        justify-content: flex-end;
+    }
+    :global {
+        .riverAnalysis-table-thead > tr > th {
+            background-color: @table-header-color !important;
+            color: #333 !important;
+        }
+
+        .riverAnalysis-table-tbody > tr.riverAnalysis-table-row-selected > td {
+            background-color: #333 !important;
+        }
+
+    }
+    .clickRowSty {
+        background-color: #a0957c;
+    }
+    
+}
+
+
+

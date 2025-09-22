@@ -1,0 +1,118 @@
+.detailBox {
+  padding: 10px;
+  height: calc(100vh - 220px);
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+.detailBox ul {
+  list-style: none;
+}
+.detailBox ul > li {
+  padding: 4px 0;
+}
+.detailBox ul > li > span:nth-child(2) {
+  margin-left: 8px;
+}
+.detailBox .detailTitle {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+}
+.detailBox .detailTitle > div:first-child {
+  flex: 1;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+.detailBox .commonTitle {
+  padding-bottom: 6px;
+  border-bottom: 2px solid #fff;
+  font-size: 16px;
+}
+.detailBox .uploadForm :global .riverAnalysis-upload.riverAnalysis-upload-drag {
+  background-color: #262d35;
+  width: 100%;
+  color: #fff;
+}
+.detailBox .uploadForm :global .riverAnalysis-upload.riverAnalysis-upload-drag p.ant-upload-text {
+  color: #fff;
+  font-size: 16px;
+}
+.detailBox .uploadForm :global .riverAnalysis-upload-list-item-name {
+  color: #fff;
+}
+.detailBox .uploadForm :global span.anticon.anticon-paper-clip {
+  color: #fff;
+}
+.detailBox .uploadForm :global span.anticon.anticon-loading.anticon-spin {
+  color: #fff;
+}
+.detailBox .uploadForm :global .riverAnalysis-upload-list-item-card-actions-btn {
+  opacity: 1;
+}
+.detailBox .uploadForm :global span.anticon.anticon-delete {
+  color: #fff !important;
+}
+.detailBox .detailOne .collapseBox {
+  display: flex;
+  align-items: center;
+}
+.detailBox .detailOne .collapseBox > div:nth-child(2) {
+  margin-left: 8px;
+}
+.detailBox .detailOne .detailOnePackUp {
+  padding: 12px 16px;
+}
+.detailBox .detailOne .detailOnePackUpThree {
+  padding-left: 8px;
+}
+.detailBox .detailOne .detailOnePackUpFour {
+  padding-left: 8px;
+}
+.detailBox .detailOne .detailOnePackUpFour .detailOnePackUpFourBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.detailBox .detailOne :global .riverAnalysis-collapse-header {
+  padding: 0 !important;
+}
+.detailBox .detailOne :global .riverAnalysis-collapse-header-text {
+  color: #fff;
+  font-size: 16px;
+  padding: 0 !important;
+}
+.detailBox .detailOne :global .riverAnalysis-collapse-content {
+  color: #fff;
+}
+.detailBox .detailTwo .detailTwoBox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+.detailBox .detailThree .detailThreeBox .detailThreeFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+.detailBox .detailBottom {
+  text-align: center;
+}
+.detailBox .fixedBottom {
+  width: 110px;
+  height: 30px;
+  line-height: 30px;
+  position: fixed;
+  bottom: 100px;
+  right: 100px;
+}
+.building{
+
+}
+.building .detailTitle {
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+}
