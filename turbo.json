@@ -1,54 +1,17 @@
 {
   "$schema": "https://turbo.build/schema.json",
   "pipeline": {
-    "start":{
+    "start:template":{
       "dependsOn": ["^build"]
     },
-    "start:lx-vm":{
-      "dependsOn": ["^build"]
+    "create-microapp":{
     },
-    "start:lx-portal":{
-      "dependsOn": ["^build"]
-    },
-    "start:op-portal":{
-      "dependsOn": ["^build"]
-    },
-    "builddoc":{
-    },
-    "buildapi":{},
     "build": {
       "dependsOn": [
         "^build"
       ],
       "outputs": ["dist/**","es/**","esm/**"]
     },
-    "build:lx-vm": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": ["dist/**","es/**","esm/**"]
-    },
-    "build:lx-portal-dev": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": ["dist/**","es/**","esm/**"]
-    },
-    "build:lx-portal-prod": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": ["dist/**","es/**","esm/**"]
-    },
-    "build:op-portal": {
-      "dependsOn": [
-        "^build"
-      ],
-      "outputs": ["dist/**","es/**","esm/**"]
-    },
-    "checkContainChinese":{},
-    "copyStyle":{},
-    "lint": {},
-    "release":{}
+    "lint": {}
   }
 }

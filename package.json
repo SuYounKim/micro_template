@@ -5,28 +5,18 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start:ui": "yarn workspace @component/ui start",
-    "build:ui": "yarn workspace @component/ui build",
-    "publish:ui": "yarn workspace @component/ui publish",
-    "start:utils": "yarn workspace @packages/utils start",
-    "build:utils": "yarn workspace @packages/utils build",
-    "publish:utils": "yarn workspace @packages/utils publish",
-    "start:service": "yarn workspace @component/service start",
-    "build:service": "yarn workspace @component/service build",
-    "publish:service": "yarn workspace @component/service publish",
+    "start": "echo \"Please use specific start commands: start:template or create-microapp\"",
+    "start:template": "yarn workspace micro-app-template start",
+    "create-microapp": "node micro-app-template/create-microapp.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "postinstall": "husky install",
-    "lint": "eslint --fix  packages/utils/src --ext js,ts,tsx,jsx  packages/utils/src --max-warnings 10",
-    "checkContainChinese": "node ./checkContainChinese.js"
+    "lint": "eslint --fix micro-app-template/src --ext js,ts,tsx,jsx --max-warnings 10"
   },
   "author": "",
   "license": "ISC",
   "private": true,
   "workspaces": [
-    "packages/servicecomponents",
-    "packages/uicomponents",
-    "packages/utils",
-    "projects/*"
+    "micro-app-template"
   ],
   "devDependencies": {
     "@commitlint/cli": "^17.4.2",
